@@ -1,0 +1,15 @@
+# Claude Code local settings
+.claude/
+
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*~
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
